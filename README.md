@@ -1,5 +1,7 @@
 # 跨境长安李哥 · 卖家精灵直播课
 
+## Cross-Border Lige · SellerSprite Live Courses
+
 60 位讲师直播课清单。
 
 打开 `index.html` 即可使用，无需安装。
